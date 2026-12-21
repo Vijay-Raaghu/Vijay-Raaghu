@@ -1,5 +1,7 @@
 ### Vijayaraghavendra M
 
+Hi, I'm Raaghu. Simple things, built well.
+
 Computer Science student who builds Android, web and Windows apps.
 
 I like working on things that solve a real problem and feel good to use. How an app looks matters to me as much as whether it works. In a team, I'm usually the one who gets people organised and moving, and I'm happy to pick up a tool I've never touched before.
