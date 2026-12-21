@@ -1,29 +1,70 @@
-# Hi, I'm Vijayaraghavendra
+### Vijayaraghavendra M
 
-I like building things that solve a real problem and feel good to use. I'm a Computer Science student at Navkis College of Engineering in Hassan, India, and I'm still exploring where I fit best. So far that has meant Android, the web and Windows.
+Computer Science student who builds Android, web and Windows apps.
 
-**I'm looking for a software internship** in Bengaluru, Mysuru or remote. [Message me on LinkedIn](https://www.linkedin.com/in/vijayaraghavendra-m-772b2a3b3).
+I like working on things that solve a real problem and feel good to use. How an app looks matters to me as much as whether it works. In a team, I'm usually the one who gets people organised and moving, and I'm happy to pick up a tool I've never touched before.
 
-## What I'm working on
+I'm still exploring where I fit best. Right now I'm working on the fundamentals behind the tools I use, including the AI coding tools I build with.
 
-### [Wisp](https://github.com/Vijay-Raaghu/wisp)
+I'm looking for a software internship in Bengaluru, Mysuru or remote. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/vijayaraghavendra-m-772b2a3b3).
 
-A floating notch, an Alt+Space launcher, live wallpapers and a Mac-style dock for Windows 11. It stays under 0.1% CPU when idle on my laptop.
+```js
+const vijay = {
+  location: "Hassan, India",
+  building: ["Wisp", "Mesh SOS"],
+  learning: ["Data Structures", "System Design"],
+  offline: "Music",
+};
+```
 
-Rust, Tauri, React and TypeScript. [Download the installer](https://github.com/Vijay-Raaghu/wisp/releases/latest)
+<br>
 
-### Mesh SOS
+#### Projects
 
-When floods take out phone towers, Mesh SOS passes messages from one Android phone to the next until they reach someone who can help. It works in English and Kannada.
+**[Wisp](https://github.com/Vijay-Raaghu/wisp)**<br>
+A desktop app that gives Windows 11 a floating notch, an Alt+Space launcher and a Mac-style dock.
 
-<img src="assets/mesh-sos.png" width="720" alt="Three Mesh SOS screens: the SOS button in English, the same screen in Kannada, and the coordinator's offline map">
+- The notch keeps music controls, a Pomodoro timer, clipboard history and quick notes in one place
+- The launcher finds apps and files, does calculations and supports plugins
+- It stays under 0.1% CPU when idle on my laptop
 
-In our simulation of 20 phones, letting phones hold a message until they met someone new raised delivery from 41% to 99%. The outdoor test with real phones is next.
+Rust, Tauri, React and TypeScript. [Download the installer](https://github.com/Vijay-Raaghu/wisp/releases/latest)<br><br>
 
-Kotlin, Jetpack Compose and Python. A college project by a team of four. The code isn't public yet.
+**Mesh SOS**<br>
+An Android app that passes emergency messages from phone to phone when floods take the network down.
 
-## Right now
+- One tap sends your location, the help you need and how many people are with you
+- Phones hold a message until they meet someone new, which raised delivery from 41% to 99% in our 20-phone simulation
+- It works in Kannada and English
 
-- **Learning:** the fundamentals behind the tools I use, including the AI coding tools I build with
-- **In a team:** usually the one getting people organised and moving
-- **Away from code:** music
+Kotlin, Jetpack Compose and Python. Built with a team of four. The outdoor test with real phones is next.
+
+<br>
+
+#### Tools
+
+<p>
+<img src="https://cdn.simpleicons.org/kotlin/8b949e" height="22" alt="Kotlin" title="Kotlin">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/jetpackcompose/8b949e" height="22" alt="Jetpack Compose" title="Jetpack Compose">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/rust/8b949e" height="22" alt="Rust" title="Rust">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/tauri/8b949e" height="22" alt="Tauri" title="Tauri">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/react/8b949e" height="22" alt="React" title="React">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/typescript/8b949e" height="22" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/javascript/8b949e" height="22" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/html5/8b949e" height="22" alt="HTML" title="HTML">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/css/8b949e" height="22" alt="CSS" title="CSS">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/supabase/8b949e" height="22" alt="Supabase" title="Supabase">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/postgresql/8b949e" height="22" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/python/8b949e" height="22" alt="Python" title="Python">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/c/8b949e" height="22" alt="C" title="C">&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/git/8b949e" height="22" alt="Git" title="Git">
+</p>
+
+<br>
+
+#### Activity
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vijay-Raaghu&theme=github">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vijay-Raaghu&theme=github_dark" width="100%" alt="My GitHub contributions over the last year">
+</picture>
